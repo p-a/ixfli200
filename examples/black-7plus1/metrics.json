@@ -1,0 +1,110 @@
+{
+  "prism": {
+    "mucsuifli_loud": {
+      "rgb_rms": 33.69
+    },
+    "quiet": {
+      "changes": [
+        38,
+        27
+      ],
+      "rgb_rms": 39.22,
+      "local_luma_rms": 4.16,
+      "pixel_luma_rms": 34.54,
+      "shadow_luma_rms": 13.7,
+      "shadow_error_rms": 5.5
+    },
+    "loud": {
+      "changes": [
+        39,
+        24
+      ],
+      "rgb_rms": 25.1,
+      "local_luma_rms": 5.8,
+      "pixel_luma_rms": 63.42,
+      "shadow_luma_rms": 56.84,
+      "shadow_error_rms": 4.7
+    }
+  },
+  "iris-dusk": {
+    "mucsuifli_loud": {
+      "rgb_rms": 31.52
+    },
+    "quiet": {
+      "changes": [
+        28,
+        27
+      ],
+      "rgb_rms": 41.38,
+      "local_luma_rms": 3.64,
+      "pixel_luma_rms": 28.26,
+      "shadow_luma_rms": 11.16,
+      "shadow_error_rms": 5.5
+    },
+    "loud": {
+      "changes": [
+        20,
+        29
+      ],
+      "rgb_rms": 23.59,
+      "local_luma_rms": 6.0,
+      "pixel_luma_rms": 61.61,
+      "shadow_luma_rms": 65.23,
+      "shadow_error_rms": 4.02
+    }
+  },
+  "swallowtail": {
+    "mucsuifli_loud": {
+      "rgb_rms": 32.87
+    },
+    "quiet": {
+      "changes": [
+        30,
+        18
+      ],
+      "rgb_rms": 40.43,
+      "local_luma_rms": 3.78,
+      "pixel_luma_rms": 28.52,
+      "shadow_luma_rms": 9.51,
+      "shadow_error_rms": 5.08
+    },
+    "loud": {
+      "changes": [
+        17,
+        12
+      ],
+      "rgb_rms": 23.91,
+      "local_luma_rms": 5.92,
+      "pixel_luma_rms": 63.48,
+      "shadow_luma_rms": 70.82,
+      "shadow_error_rms": 3.98
+    }
+  },
+  "dichroic": {
+    "mucsuifli_loud": {
+      "rgb_rms": 32.56
+    },
+    "quiet": {
+      "changes": [
+        19,
+        39
+      ],
+      "rgb_rms": 37.96,
+      "local_luma_rms": 3.92,
+      "pixel_luma_rms": 24.9,
+      "shadow_luma_rms": 8.14,
+      "shadow_error_rms": 5.13
+    },
+    "loud": {
+      "changes": [
+        27,
+        19
+      ],
+      "rgb_rms": 21.59,
+      "local_luma_rms": 5.67,
+      "pixel_luma_rms": 56.82,
+      "shadow_luma_rms": 57.13,
+      "shadow_error_rms": 4.14
+    }
+  }
+}

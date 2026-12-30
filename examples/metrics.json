@@ -1,0 +1,110 @@
+{
+  "prism": {
+    "mucsuifli_loud": {
+      "rgb_rms": 33.69
+    },
+    "quiet": {
+      "changes": [
+        37,
+        30
+      ],
+      "rgb_rms": 39.25,
+      "local_luma_rms": 4.77,
+      "pixel_luma_rms": 34.79,
+      "shadow_luma_rms": 13.72,
+      "shadow_error_rms": 5.5
+    },
+    "loud": {
+      "changes": [
+        35,
+        21
+      ],
+      "rgb_rms": 25.23,
+      "local_luma_rms": 6.4,
+      "pixel_luma_rms": 63.41,
+      "shadow_luma_rms": 56.83,
+      "shadow_error_rms": 4.71
+    }
+  },
+  "iris-dusk": {
+    "mucsuifli_loud": {
+      "rgb_rms": 31.52
+    },
+    "quiet": {
+      "changes": [
+        30,
+        27
+      ],
+      "rgb_rms": 41.6,
+      "local_luma_rms": 4.94,
+      "pixel_luma_rms": 29.47,
+      "shadow_luma_rms": 12.24,
+      "shadow_error_rms": 5.66
+    },
+    "loud": {
+      "changes": [
+        24,
+        28
+      ],
+      "rgb_rms": 23.85,
+      "local_luma_rms": 6.38,
+      "pixel_luma_rms": 61.97,
+      "shadow_luma_rms": 65.28,
+      "shadow_error_rms": 4.08
+    }
+  },
+  "swallowtail": {
+    "mucsuifli_loud": {
+      "rgb_rms": 32.87
+    },
+    "quiet": {
+      "changes": [
+        30,
+        21
+      ],
+      "rgb_rms": 40.47,
+      "local_luma_rms": 4.38,
+      "pixel_luma_rms": 29.56,
+      "shadow_luma_rms": 11.79,
+      "shadow_error_rms": 5.11
+    },
+    "loud": {
+      "changes": [
+        21,
+        15
+      ],
+      "rgb_rms": 23.99,
+      "local_luma_rms": 6.99,
+      "pixel_luma_rms": 63.82,
+      "shadow_luma_rms": 71.06,
+      "shadow_error_rms": 4.03
+    }
+  },
+  "dichroic": {
+    "mucsuifli_loud": {
+      "rgb_rms": 32.56
+    },
+    "quiet": {
+      "changes": [
+        20,
+        36
+      ],
+      "rgb_rms": 37.94,
+      "local_luma_rms": 3.25,
+      "pixel_luma_rms": 24.64,
+      "shadow_luma_rms": 8.77,
+      "shadow_error_rms": 5.1
+    },
+    "loud": {
+      "changes": [
+        26,
+        22
+      ],
+      "rgb_rms": 21.56,
+      "local_luma_rms": 5.61,
+      "pixel_luma_rms": 56.95,
+      "shadow_luma_rms": 57.43,
+      "shadow_error_rms": 4.15
+    }
+  }
+}
